@@ -21,7 +21,10 @@
 <meta property="og:site_name" content="Tantos">
 <meta property="og:title" content="Tantos · Anotador de dominó">
 <meta property="og:description" content="Olvídate del papel y el lápiz. Tantos lleva la cuenta por ti.">
-<meta property="og:image" content="https://tantosapp.com/img/og.jpg?v=2">
+<meta property="og:image" content="https://tantosapp.com/img/og-2.jpg">
+<meta property="og:image:secure_url" content="https://tantosapp.com/img/og-2.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="El mejor anotador de dominó. Olvídate del papel y el lápiz. Tantos lleva la cuenta por ti.">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -866,14 +869,18 @@
 
   function known(l) { return LANGS.indexOf(l) >= 0; }
 
-  // ?lang= first, then the visitor's last pick, then the browser's language;
-  // Spanish for any language the site doesn't have.
+  // ?lang= first, then the visitor's last pick, then the first of the browser's
+  // languages the site has; Spanish if it has none of them.
   function pickLang() {
     var p = new URLSearchParams(location.search).get("lang");
     if (known(p)) return p;
     try { var s = localStorage.getItem("tantos-lang"); if (known(s)) return s; } catch (e) {}
-    var n = ((navigator.languages && navigator.languages[0]) || navigator.language || "es").toLowerCase().slice(0, 2);
-    return known(n) ? n : "es";
+    var prefs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language];
+    for (var i = 0; i < prefs.length; i++) {
+      var n = String(prefs[i] || "").toLowerCase().slice(0, 2);
+      if (known(n)) return n;
+    }
+    return "es";
   }
 
   function apply(lang) {
