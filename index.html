@@ -116,7 +116,8 @@
   .phone img { width: 100%; height: auto; border-radius: calc(var(--w) * 0.137); background: var(--bg); }
   .phone::after {
     content: ""; position: absolute; left: 50%; transform: translateX(-50%);
-    top: calc(var(--w) * 0.055); width: calc(var(--w) * 0.30); height: calc(var(--w) * 0.088);
+    /* The iPhone 18 Pro's smaller island, measured on its simulator. */
+    top: calc(var(--w) * 0.058); width: calc(var(--w) * 0.203); height: calc(var(--w) * 0.078);
     border-radius: 999px; background: #000;
   }
   .duo { position: relative; height: 650px; }
