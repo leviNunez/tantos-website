@@ -162,6 +162,7 @@
   .perks { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
   .perks li { display: flex; gap: 16px; align-items: flex-start; background: rgba(255,255,255,0.12); border-radius: 20px; padding: 20px 22px; }
   .perks li.main { background: #fff; color: var(--ink); }
+  .perks li.wide { grid-column: 1 / -1; }
   .perks li.main svg { color: var(--blue); }
   .perks li.main span { color: var(--ink-2); }
   .perks svg { width: 26px; height: 26px; flex-shrink: 0; margin-top: 1px; }
@@ -347,6 +348,19 @@
 
         <article class="row">
           <div>
+            <div class="icon i-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg></div>
+            <h3 data-i18n="r9.t">Celebra cada victoria</h3>
+            <p data-i18n="r9.d">Cuando alguien gana, suena la música y las fichas bailan. Cada equipo o jugador elige su celebración.</p>
+            <ul class="rules">
+              <li><span class="dot" style="background: var(--green);"></span><span><b data-i18n="r9.l1b">Gratis:</b> <span data-i18n="r9.l1">Tambor y Épica.</span></span></li>
+              <li><span class="dot" style="background: var(--blue);"></span><span><b data-i18n="r9.l2b">Con Pro o un solo pago:</b> <span data-i18n="r9.l2">Merengue, Bachata, Salsa y Dembow.</span></span></li>
+            </ul>
+          </div>
+          <div class="row-shot t-red"><div class="phone"><img data-img="celebracion" data-i18n-alt="r9.alt" src="img/es/celebracion.webp" alt="Pantalla para elegir la celebración de un equipo" width="720" height="1561" loading="lazy"></div></div>
+        </article>
+
+        <article class="row">
+          <div>
             <div class="icon i-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8"></path><path d="M3.5 4v4h4"></path><path d="M12 7.5V12l3 2"></path></svg></div>
             <h3 data-i18n="r6.t">Posiciones e historial</h3>
             <p data-i18n="r6.d">Partidas ganadas, perdidas y puntos totales de cada equipo, y el historial de cada partida con su resultado y lo que duró.</p>
@@ -390,6 +404,7 @@
           <li class="main"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8"></path><path d="M3.5 4v4h4"></path><path d="M12 7.5V12l3 2"></path></svg><div><b data-i18n="p2.t">Historial completo</b><span data-i18n="p2.d">Todas tus partidas con su detalle, cuántas has jugado y los mejores y peores equipos y jugadores.</span></div></li>
           <li class="main"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20v-8"></path><path d="M12 20V5"></path><path d="M18 20v-11"></path></svg><div><b data-i18n="p3.t">Pantalla de juego avanzada</b><span data-i18n="p3.d">Todas las opciones a un toque.</span></div></li>
           <li class="main"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9"></path><path d="M12 3a9 9 0 0 1 9 9h-9z"></path></svg><div><b data-i18n="p4.t">Más estadísticas</b><span data-i18n="p4.d">Mira la racha actual, manos ganadas, mejor mano y más.</span></div></li>
+          <li class="main wide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg><div><b data-i18n="p9.t">Más celebraciones</b><span data-i18n="p9.d">Celebra cada partida ganada con Merengue, Bachata, Salsa o Dembow.</span></div></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 8h3"></path><path d="M9.5 6.5v3"></path><path d="M13 8h3"></path><path d="M8 15h3"></path><path d="M13 13.5l3 3"></path><path d="M16 13.5l-3 3"></path></svg><div><b data-i18n="p5.t">Anotador con suma</b><span data-i18n="p5.d">Revisa tu nuevo total antes de anotar, como «Total: 141 + 74 = 215».</span></div></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10"></path><path d="M18 6h2"></path><circle cx="16" cy="6" r="2"></circle><path d="M4 12h2"></path><path d="M10 12h10"></path><circle cx="8" cy="12" r="2"></circle><path d="M4 18h10"></path><path d="M18 18h2"></path><circle cx="16" cy="18" r="2"></circle></svg><div><b data-i18n="p6.t">Reglas de la casa personalizables</b><span data-i18n="p6.d">Crea reglas nuevas además de las que vienen incluidas.</span></div></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18h10.5a4.5 4.5 0 0 0 .4-8.98A6 6 0 0 0 6.3 10.1 4 4 0 0 0 7 18z"></path></svg><div><b data-i18n="p7.t">Guardado en la nube</b><span data-i18n="p7.d">Tus partidas en cualquier teléfono.</span></div></li>
@@ -504,6 +519,13 @@
       "r5.t": "Resultados de cada partida",
       "r5.d": "Al terminar una partida, mira quién ganó, a qué hora empezó, cuánto duró y cuántas manos se jugaron. Compártelo con un toque.",
       "r5.alt": "Pantalla de resultados de una partida",
+      "r9.t": "Celebra cada victoria",
+      "r9.d": "Cuando alguien gana, suena la música y las fichas bailan. Cada equipo o jugador elige su celebración.",
+      "r9.l1b": "Gratis:",
+      "r9.l1": "Tambor y Épica.",
+      "r9.l2b": "Con Pro o un solo pago:",
+      "r9.l2": "Merengue, Bachata, Salsa y Dembow.",
+      "r9.alt": "Pantalla para elegir la celebración de un equipo",
       "r6.t": "Posiciones e historial",
       "r6.d": "Partidas ganadas, perdidas y puntos totales de cada equipo, y el historial de cada partida con su resultado y lo que duró.",
       "r6.alt": "Pantalla de estadísticas e historial",
@@ -518,6 +540,7 @@
       "p2.t": "Historial completo", "p2.d": "Todas tus partidas con su detalle, cuántas has jugado y los mejores y peores equipos y jugadores.",
       "p3.t": "Pantalla de juego avanzada", "p3.d": "Todas las opciones a un toque.",
       "p4.t": "Más estadísticas", "p4.d": "Mira la racha actual, manos ganadas, mejor mano y más.",
+      "p9.t": "Más celebraciones", "p9.d": "Celebra cada partida ganada con Merengue, Bachata, Salsa o Dembow.",
       "p5.t": "Anotador con suma", "p5.d": "Revisa tu nuevo total antes de anotar, como «Total: 141 + 74 = 215».",
       "p6.t": "Reglas de la casa personalizables", "p6.d": "Crea reglas nuevas además de las que vienen incluidas.",
       "p7.t": "Guardado en la nube", "p7.d": "Tus partidas en cualquier teléfono.",
@@ -566,6 +589,13 @@
       "r5.t": "Results for every match",
       "r5.d": "When a match ends, see who won, when it started, how long it took and how many hands were played. Share it with one tap.",
       "r5.alt": "Match results screen",
+      "r9.t": "Celebrate every win",
+      "r9.d": "When someone wins, the music plays and the tiles dance. Each team or player picks their own celebration.",
+      "r9.l1b": "Free:",
+      "r9.l1": "Tambor and Epic.",
+      "r9.l2b": "With Pro or one payment:",
+      "r9.l2": "Merengue, Bachata, Salsa and Dembow.",
+      "r9.alt": "Screen for choosing a team's celebration",
       "r6.t": "Standings and history",
       "r6.d": "Matches won, matches lost and total points for every team, plus every match with its result and how long it took.",
       "r6.alt": "Stats and history screen",
@@ -580,6 +610,7 @@
       "p2.t": "Full history", "p2.d": "All your matches with their details, how many you've played, and the best and worst teams and players.",
       "p3.t": "Advanced game screen", "p3.d": "All options just a tap away.",
       "p4.t": "More stats", "p4.d": "See the current streak, hands won, the best hand and more.",
+      "p9.t": "More celebrations", "p9.d": "Celebrate each win with Merengue, Bachata, Salsa or Dembow.",
       "p5.t": "Score sheet with the sum", "p5.d": "Check your new total before you save, like “Total: 141 + 74 = 215”.",
       "p6.t": "Custom house rules", "p6.d": "Create new rules beyond the built-in ones.",
       "p7.t": "Cloud backup", "p7.d": "Your matches on any phone.",
@@ -638,6 +669,13 @@
       "r5.t": "Les résultats de chaque partie",
       "r5.d": "À la fin d’une partie, voyez qui a gagné, quand elle a commencé, combien de temps elle a duré et combien de manches ont été jouées. Partagez les résultats d’un seul geste.",
       "r5.alt": "Écran des résultats d’une partie",
+      "r9.t": "Fêtez chaque victoire",
+      "r9.d": "Quand quelqu’un gagne, la musique joue et les dominos dansent. Chaque équipe ou joueur choisit sa célébration.",
+      "r9.l1b": "Gratuit :",
+      "r9.l1": "Tambor et Épique.",
+      "r9.l2b": "Avec Pro ou un paiement unique :",
+      "r9.l2": "Merengue, Bachata, Salsa et Dembow.",
+      "r9.alt": "Écran pour choisir la célébration d’une équipe",
       "r6.t": "Classement et historique",
       "r6.d": "Parties gagnées, parties perdues et points totaux de chaque équipe, plus chaque partie avec son résultat et sa durée.",
       "r6.alt": "Écran Statistiques",
@@ -657,6 +695,7 @@
       "p3.d": "Toutes les options à portée de doigt.",
       "p4.t": "Plus de statistiques",
       "p4.d": "Voyez la série en cours, les manches gagnées, la meilleure manche et plus encore.",
+      "p9.t": "Plus de célébrations", "p9.d": "Fêtez chaque victoire avec Merengue, Bachata, Salsa ou Dembow.",
       "p5.t": "Feuille de score avec total",
       "p5.d": "Vérifiez votre nouveau total avant d’enregistrer, comme « Total : 141 + 74 = 215 ».",
       "p6.t": "Règles de la table personnalisées",
@@ -728,6 +767,13 @@
       "r5.t": "Resultados de cada partida",
       "r5.d": "Quando uma partida termina, veja quem ganhou, quando começou, quanto durou e quantas rodadas foram jogadas. Compartilhe com um toque.",
       "r5.alt": "Tela de resultados da partida",
+      "r9.t": "Comemore cada vitória",
+      "r9.d": "Quando alguém ganha, a música toca e as peças dançam. Cada dupla ou jogador escolhe sua comemoração.",
+      "r9.l1b": "Grátis:",
+      "r9.l1": "Tambor e Épica.",
+      "r9.l2b": "Com o Pro ou um único pagamento:",
+      "r9.l2": "Merengue, Bachata, Salsa e Dembow.",
+      "r9.alt": "Tela para escolher a comemoração de uma dupla",
       "r6.t": "Classificação e histórico",
       "r6.d": "Partidas ganhas, partidas perdidas e pontos totais de cada dupla, além de cada partida com o resultado e quanto durou.",
       "r6.alt": "Tela “Estatísticas”",
@@ -747,6 +793,7 @@
       "p3.d": "Todas as opções a um toque.",
       "p4.t": "Mais estatísticas",
       "p4.d": "Veja a sequência atual, as rodadas ganhas, a melhor rodada e mais.",
+      "p9.t": "Mais comemorações", "p9.d": "Comemore cada vitória com Merengue, Bachata, Salsa ou Dembow.",
       "p5.t": "Placar com a soma",
       "p5.d": "Confira seu novo total antes de salvar, como “Total: 141 + 74 = 215”.",
       "p6.t": "Regras da mesa personalizadas",
@@ -818,6 +865,13 @@
       "r5.t": "نتائج كل مباراة",
       "r5.d": "عند انتهاء المباراة، اعرف من فاز، ومتى بدأت، وكم استغرقت، وكم جولة لُعبت. وشاركها بلمسة واحدة.",
       "r5.alt": "شاشة نتائج المباراة",
+      "r9.t": "احتفل بكل فوز",
+      "r9.d": "عندما يفوز أحد، تُعزف الموسيقى وترقص أحجار الدومينو. ويختار كل فريق أو لاعب احتفاله.",
+      "r9.l1b": "مجانًا:",
+      "r9.l1": "Tambor وملحمية.",
+      "r9.l2b": "مع Pro أو بدفعة واحدة:",
+      "r9.l2": "Merengue وBachata وSalsa وDembow.",
+      "r9.alt": "شاشة اختيار احتفال الفريق",
       "r6.t": "الترتيب والسجل",
       "r6.d": "المباريات الرابحة والخاسرة ومجموع النقاط لكل فريق، إلى جانب كل مباراة بنتيجتها ومدتها.",
       "r6.alt": "شاشة «الإحصاءات»",
@@ -837,6 +891,7 @@
       "p3.d": "كل الخيارات بضغطة واحدة.",
       "p4.t": "مزيد من الإحصاءات",
       "p4.d": "اطّلع على السلسلة الحالية والجولات الرابحة وأفضل جولة والمزيد.",
+      "p9.t": "مزيد من الاحتفالات", "p9.d": "احتفل بكل فوز مع Merengue أو Bachata أو Salsa أو Dembow.",
       "p5.t": "ورقة تسجيل تحسب المجموع",
       "p5.d": "راجع مجموعك الجديد قبل الحفظ، مثل «المجموع: 141 + 74 = 215».",
       "p6.t": "قواعد طاولة مخصّصة",
